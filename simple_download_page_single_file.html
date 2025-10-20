@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ดาวน์โหลดไฟล์</title>
+  <meta name="description" content="หน้าเว็บดาวน์โหลดไฟล์แบบง่ายที่สุด — อัปโหลดและใช้งานได้ทันที" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0f172a;--card:#111827;--muted:#94a3b8;--text:#e5e7eb;--accent:#22c55e;--accent2:#38bdf8;--border:#1f2937}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";background:linear-gradient(180deg,#0b1222,#0f172a);color:var(--text)}
+    .wrap{max-width:920px;margin:40px auto;padding:24px}
+    header{display:flex;gap:16px;align-items:center;justify-content:space-between;margin-bottom:16px}
+    h1{font-size: clamp(24px, 4vw, 36px);margin:0;font-weight:700;letter-spacing:.3px}
+    p.lead{margin:.25rem 0 1rem;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:14px}
+    @media(min-width:680px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    .card{background:linear-gradient(180deg,#0d1324,#0b1020);border:1px solid var(--border);border-radius:18px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    .title{font-weight:600;margin:0 0 4px;font-size:16px}
+    .meta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+    .badge{font-size:12px;color:#cbd5e1;background:#0b162b;border:1px solid #1e293b;padding:4px 8px;border-radius:999px}
+    .desc{color:#93a7c1;font-size:14px;margin:0 0 12px}
+    .btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(180deg,#22c55e,#16a34a);color:#06220f;text-decoration:none;font-weight:700;border-radius:12px;padding:10px 14px;border:1px solid #14532d}
+    .btn:hover{filter:brightness(1.05)}
+    .row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    footer{margin-top:28px;color:var(--muted);font-size:13px}
+    code{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;}
+    .note{background:#0b162b;border:1px dashed #1e293b;border-radius:14px;padding:12px;margin:16px 0;color:#a5b4fc}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>ศูนย์ดาวน์โหลด</h1>
+        <p class="lead">กดดาวน์โหลดไฟล์ได้ทันที ไม่มีขั้นตอนซับซ้อน</p>
+      </div>
+    </header>
+
+    <!-- ❖ วิธีใช้งาน (ลบกล่องนี้ได้เมื่ออัปจริง) -->
+    <div class="note">
+      <strong>วิธีใช้งานไฟล์นี้อย่างง่าย</strong>
+      <ol>
+        <li>วางไฟล์ที่ต้องการแจกไว้ในโฟลเดอร์ <code>/downloads</code> (เช่น <code>/downloads/app-1.0.0-win.exe</code>)</li>
+        <li>แก้ลิงก์ <code>href</code>, ชื่อไฟล์, ขนาด และคำอธิบาย ในการ์ดด้านล่างตามจริง</li>
+        <li>อัปทั้งโฟลเดอร์ขึ้น GitHub Pages / Netlify / Vercel แล้วเปิดใช้ได้ทันที</li>
+      </ol>
+    </div>
+
+    <!-- ❖ รายการไฟล์ ดาวน์โหลด: คัดลอกการ์ด .card เพิ่มได้เรื่อยๆ -->
+    <section class="grid">
+      <article class="card">
+        <h3 class="title">แอปตัวอย่าง 1.0.0 (Windows)</h3>
+        <p class="desc">ตัวติดตั้งสำหรับ Windows 10/11 พร้อมไดรเวอร์</p>
+        <div class="meta">
+          <span class="badge">120 MB</span>
+          <span class="badge">อัปเดต: 2025-10-01</span>
+          <span class="badge">SHA256: <code>xxxx..</code></span>
+        </div>
+        <div class="row">
+          <a class="btn" href="downloads/app-1.0.0-win.exe" download>
+            <!-- svg icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" stroke="#052e16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            ดาวน์โหลด
+          </a>
+          <a class="badge" href="downloads/app-1.0.0-win.exe" target="_blank" rel="noopener">ลิงก์ตรง</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3 class="title">แอปตัวอย่าง 1.0.0 (macOS)</h3>
+        <p class="desc">ไฟล์ .dmg สำหรับ macOS 12+</p>
+        <div class="meta">
+          <span class="badge">115 MB</span>
+          <span class="badge">อัปเดต: 2025-10-01</span>
+          <span class="badge">SHA256: <code>yyyy..</code></span>
+        </div>
+        <div class="row">
+          <a class="btn" href="downloads/app-1.0.0-mac.dmg" download>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" stroke="#052e16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            ดาวน์โหลด
+          </a>
+          <a class="badge" href="downloads/app-1.0.0-mac.dmg" target="_blank" rel="noopener">ลิงก์ตรง</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <p>© <span id="y"></span> โปรเจ็กต์ของคุณ • ให้บริการผ่าน HTTPS เท่านั้น</p>
+    </footer>
+  </div>
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
